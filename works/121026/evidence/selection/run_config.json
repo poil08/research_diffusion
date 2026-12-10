@@ -1,0 +1,83 @@
+{
+  "cuda_runtime": "12.8",
+  "cutoffs": [
+    0.025,
+    0.05,
+    0.075,
+    0.1,
+    0.125,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.4,
+    0.5,
+    null
+  ],
+  "device": "cuda:0",
+  "evaluation_images_opened": false,
+  "experiment": "cifar_selection_matching",
+  "feature_batch": 8,
+  "fft_selection_rule": "Global equal-weight mean top-1 and per-corruption/severity maxima; exact ties smallest R, full last.",
+  "gpu": "NVIDIA L40S",
+  "input_hashes": {
+    "/yunity/poil08/cifar10_corruption_inputs_001/input_report.json": "49cb3d176c66ae4cbaff862622eede5eec061e953fa1c2b082ab0e6d3070332f",
+    "/yunity/poil08/cifar10_corruption_inputs_001/selection/original_uint8.npy": "aa9916ec3b03621816241d4f332325a4e1257b9767e5d37d786f379f6731c623",
+    "/yunity/poil08/cifar10_corruption_inputs_001/selection/records.json": "dca68fb579c95472a5afdef9ae68c222b3d2c4e3fab7d9576ef3699a37aec2ed",
+    "/yunity/poil08/cifar10_corruption_inputs_001/split.json": "98fe7657501c0249e2f91676f88005bf59909de23bffc1efb5d167326db0bd58",
+    "/yunity/poil08/cifar10_corruptions_full_001/generation_manifest.json": "c602664be99bab9d374aec423f1c6aca4927cca3082974706e25abe2d44e6514",
+    "/yunity/poil08/cifar10_metric_validation_001/validation_report.json": "a799f2afaa8a8a43e1c1de98c9c6d106ca478798b53e5c0cf2c5e13b87a60f49"
+  },
+  "methods": [
+    "mse",
+    "psnr",
+    "ssim",
+    "lpips_alex",
+    "sscd_cosine",
+    "fft_R0.025",
+    "fft_R0.05",
+    "fft_R0.075",
+    "fft_R0.1",
+    "fft_R0.125",
+    "fft_R0.15",
+    "fft_R0.2",
+    "fft_R0.25",
+    "fft_R0.3",
+    "fft_R0.4",
+    "fft_R0.5",
+    "fft_full"
+  ],
+  "n_candidates": 1000,
+  "n_queries": 75000,
+  "pair_batch": 32,
+  "protocol": {
+    "comparison_limit": "Different representations and SSCD input size mean method differences cannot be attributed solely to a single feature type. Upsampling adds no source information.",
+    "fft": "64x64 RGB [-1,1] -> grayscale weights .299,.587,.114 -> spatial mean subtraction -> orthonormal FFT2 -> log1p(abs(FFT)**2). Phase discarded; DC excluded; RMS difference.",
+    "fft_cutoffs": "Selection sweep of the recorded 12 cumulative-radius candidates, including full spectrum.",
+    "implementation": "LPIPS normalized features cached once per image; calibrated squared distances accumulated in float64. SSIM uses float64 separable valid Gaussian convolutions. Compared to Step 5 within numerical tolerances; not claimed bit-identical.",
+    "lpips": "lpips 0.1.4, AlexNet, calibrated metric version 0.1, pretrained backbone, eval mode; 64x64 RGB in [-1,1]; lower is closer.",
+    "mse": "Mean squared error across all RGB pixels in [0,1], float64; lower is closer.",
+    "psnr": "10*log10(1/MSE), data range 1; exact equality gives +inf. Ranking/ties use underlying MSE.",
+    "shared_input": "Native uint8 RGB 32x32 -> Pillow bilinear resize 64x64 for MSE, PSNR, SSIM, FFT and LPIPS. No crop.",
+    "sscd": "Official sscd_disc_mixup TorchScript; native RGB resized directly to 320x320 with Pillow bilinear, then [0,1], ImageNet mean (.485,.456,.406)/std (.229,.224,.225). L2-normalized 512D descriptors; cosine similarity; no whitening or score normalization.",
+    "ssim": "skimage RGB channel mean; data_range=1; gaussian_weights=True; sigma=1.5; win_size=11; use_sample_covariance=False; K1=.01 K2=.03; higher is closer.",
+    "ties": "Convert to lower-is-better costs (PSNR uses MSE); nearest candidates satisfy abs(cost-min)<=1e-8+1e-6*abs(min). Correct ID receives 1/k credit among k ties."
+  },
+  "query_block": 64,
+  "runtime": {
+    "Pillow": "11.3.0",
+    "lpips": "0.1.4",
+    "numpy": "1.26.4",
+    "scikit-image": "0.25.2",
+    "scipy": "1.15.3",
+    "torch": "2.9.1",
+    "torchvision": "0.24.1"
+  },
+  "schema_version": 1,
+  "score_dtype": "float64",
+  "scripts": {
+    "cifar_metrics.py": "a0ce93b531a278f5bc29ba7d541ce0d0bff9593e77618c0768495307d29a5561",
+    "fast_metrics.py": "5813e2e393ef03a7c297506471f5ecd33ac5d5fcc97b80d41f97b51e3c5f77b9",
+    "match_cifar_selection.py": "f8ef499c9409a71e4c6b660319632ccbf3ce1793fabc85f173a9df849de039c5"
+  }
+}

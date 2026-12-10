@@ -1,0 +1,1205 @@
+{
+  "caution": "Selection-derived maxima are optimistic. No evaluation performed; do not retune these choices after evaluation.",
+  "global_method": "fft_R0.1",
+  "global_selection_accuracy": 0.8870666666666667,
+  "per_condition": [
+    {
+      "corruption": "gaussian_noise",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 1,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "gaussian_noise",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 2,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "gaussian_noise",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 3,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "gaussian_noise",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 4,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "gaussian_noise",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 5,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "shot_noise",
+      "selected_method": "fft_R0.025",
+      "selection_accuracy": 1.0,
+      "severity": 1,
+      "tied_best_methods": [
+        "fft_R0.025",
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "shot_noise",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 2,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "shot_noise",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 3,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "shot_noise",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 4,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "shot_noise",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 5,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "impulse_noise",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 1,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "impulse_noise",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 2,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "impulse_noise",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 3,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "impulse_noise",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 4,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "impulse_noise",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 5,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "defocus_blur",
+      "selected_method": "fft_R0.025",
+      "selection_accuracy": 1.0,
+      "severity": 1,
+      "tied_best_methods": [
+        "fft_R0.025",
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "defocus_blur",
+      "selected_method": "fft_R0.025",
+      "selection_accuracy": 1.0,
+      "severity": 2,
+      "tied_best_methods": [
+        "fft_R0.025",
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "defocus_blur",
+      "selected_method": "fft_R0.025",
+      "selection_accuracy": 1.0,
+      "severity": 3,
+      "tied_best_methods": [
+        "fft_R0.025",
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "defocus_blur",
+      "selected_method": "fft_R0.025",
+      "selection_accuracy": 1.0,
+      "severity": 4,
+      "tied_best_methods": [
+        "fft_R0.025",
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "defocus_blur",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 5,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075"
+      ]
+    },
+    {
+      "corruption": "glass_blur",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 1,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "glass_blur",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 2,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "glass_blur",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 3,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "glass_blur",
+      "selected_method": "fft_R0.1",
+      "selection_accuracy": 1.0,
+      "severity": 4,
+      "tied_best_methods": [
+        "fft_R0.1"
+      ]
+    },
+    {
+      "corruption": "glass_blur",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 0.999,
+      "severity": 5,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.1"
+      ]
+    },
+    {
+      "corruption": "motion_blur",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 1,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "motion_blur",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 2,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "motion_blur",
+      "selected_method": "fft_R0.075",
+      "selection_accuracy": 1.0,
+      "severity": 3,
+      "tied_best_methods": [
+        "fft_R0.075",
+        "fft_R0.1"
+      ]
+    },
+    {
+      "corruption": "motion_blur",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 4,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125"
+      ]
+    },
+    {
+      "corruption": "motion_blur",
+      "selected_method": "fft_R0.075",
+      "selection_accuracy": 0.998,
+      "severity": 5,
+      "tied_best_methods": [
+        "fft_R0.075"
+      ]
+    },
+    {
+      "corruption": "zoom_blur",
+      "selected_method": "fft_R0.075",
+      "selection_accuracy": 1.0,
+      "severity": 1,
+      "tied_best_methods": [
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "zoom_blur",
+      "selected_method": "fft_R0.075",
+      "selection_accuracy": 0.999,
+      "severity": 2,
+      "tied_best_methods": [
+        "fft_R0.075",
+        "fft_R0.1"
+      ]
+    },
+    {
+      "corruption": "zoom_blur",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 0.996,
+      "severity": 3,
+      "tied_best_methods": [
+        "fft_R0.05"
+      ]
+    },
+    {
+      "corruption": "zoom_blur",
+      "selected_method": "fft_R0.075",
+      "selection_accuracy": 0.982,
+      "severity": 4,
+      "tied_best_methods": [
+        "fft_R0.075"
+      ]
+    },
+    {
+      "corruption": "zoom_blur",
+      "selected_method": "fft_R0.075",
+      "selection_accuracy": 0.927,
+      "severity": 5,
+      "tied_best_methods": [
+        "fft_R0.075"
+      ]
+    },
+    {
+      "corruption": "snow",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 1,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "snow",
+      "selected_method": "fft_R0.075",
+      "selection_accuracy": 1.0,
+      "severity": 2,
+      "tied_best_methods": [
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "snow",
+      "selected_method": "fft_R0.125",
+      "selection_accuracy": 0.991,
+      "severity": 3,
+      "tied_best_methods": [
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "snow",
+      "selected_method": "fft_R0.2",
+      "selection_accuracy": 0.969,
+      "severity": 4,
+      "tied_best_methods": [
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "snow",
+      "selected_method": "fft_R0.2",
+      "selection_accuracy": 0.957,
+      "severity": 5,
+      "tied_best_methods": [
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "frost",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 1,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "frost",
+      "selected_method": "fft_R0.1",
+      "selection_accuracy": 0.994,
+      "severity": 2,
+      "tied_best_methods": [
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "frost",
+      "selected_method": "fft_R0.125",
+      "selection_accuracy": 0.979,
+      "severity": 3,
+      "tied_best_methods": [
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "frost",
+      "selected_method": "fft_R0.15",
+      "selection_accuracy": 0.988,
+      "severity": 4,
+      "tied_best_methods": [
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "frost",
+      "selected_method": "fft_R0.25",
+      "selection_accuracy": 0.957,
+      "severity": 5,
+      "tied_best_methods": [
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "fog",
+      "selected_method": "fft_R0.15",
+      "selection_accuracy": 0.996,
+      "severity": 1,
+      "tied_best_methods": [
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "fog",
+      "selected_method": "fft_R0.125",
+      "selection_accuracy": 0.457,
+      "severity": 2,
+      "tied_best_methods": [
+        "fft_R0.125"
+      ]
+    },
+    {
+      "corruption": "fog",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 0.017,
+      "severity": 3,
+      "tied_best_methods": [
+        "fft_R0.05"
+      ]
+    },
+    {
+      "corruption": "fog",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 0.012,
+      "severity": 4,
+      "tied_best_methods": [
+        "fft_R0.05"
+      ]
+    },
+    {
+      "corruption": "fog",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 0.003,
+      "severity": 5,
+      "tied_best_methods": [
+        "fft_R0.05"
+      ]
+    },
+    {
+      "corruption": "brightness",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 1,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "brightness",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 2,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "brightness",
+      "selected_method": "fft_R0.1",
+      "selection_accuracy": 0.999,
+      "severity": 3,
+      "tied_best_methods": [
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "brightness",
+      "selected_method": "fft_R0.15",
+      "selection_accuracy": 0.996,
+      "severity": 4,
+      "tied_best_methods": [
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "brightness",
+      "selected_method": "fft_R0.15",
+      "selection_accuracy": 0.928,
+      "severity": 5,
+      "tied_best_methods": [
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "contrast",
+      "selected_method": "fft_R0.125",
+      "selection_accuracy": 0.999,
+      "severity": 1,
+      "tied_best_methods": [
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4"
+      ]
+    },
+    {
+      "corruption": "contrast",
+      "selected_method": "fft_R0.125",
+      "selection_accuracy": 0.005,
+      "severity": 2,
+      "tied_best_methods": [
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "contrast",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 0.002,
+      "severity": 3,
+      "tied_best_methods": [
+        "fft_R0.05"
+      ]
+    },
+    {
+      "corruption": "contrast",
+      "selected_method": "fft_R0.025",
+      "selection_accuracy": 0.001,
+      "severity": 4,
+      "tied_best_methods": [
+        "fft_R0.025",
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "contrast",
+      "selected_method": "fft_R0.025",
+      "selection_accuracy": 0.001,
+      "severity": 5,
+      "tied_best_methods": [
+        "fft_R0.025",
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "elastic_transform",
+      "selected_method": "fft_R0.075",
+      "selection_accuracy": 0.791,
+      "severity": 1,
+      "tied_best_methods": [
+        "fft_R0.075"
+      ]
+    },
+    {
+      "corruption": "elastic_transform",
+      "selected_method": "fft_R0.075",
+      "selection_accuracy": 0.871,
+      "severity": 2,
+      "tied_best_methods": [
+        "fft_R0.075"
+      ]
+    },
+    {
+      "corruption": "elastic_transform",
+      "selected_method": "fft_R0.075",
+      "selection_accuracy": 0.914,
+      "severity": 3,
+      "tied_best_methods": [
+        "fft_R0.075"
+      ]
+    },
+    {
+      "corruption": "elastic_transform",
+      "selected_method": "fft_R0.075",
+      "selection_accuracy": 0.948,
+      "severity": 4,
+      "tied_best_methods": [
+        "fft_R0.075"
+      ]
+    },
+    {
+      "corruption": "elastic_transform",
+      "selected_method": "fft_R0.075",
+      "selection_accuracy": 0.998,
+      "severity": 5,
+      "tied_best_methods": [
+        "fft_R0.075"
+      ]
+    },
+    {
+      "corruption": "pixelate",
+      "selected_method": "fft_R0.025",
+      "selection_accuracy": 1.0,
+      "severity": 1,
+      "tied_best_methods": [
+        "fft_R0.025",
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "pixelate",
+      "selected_method": "fft_R0.025",
+      "selection_accuracy": 1.0,
+      "severity": 2,
+      "tied_best_methods": [
+        "fft_R0.025",
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "pixelate",
+      "selected_method": "fft_R0.025",
+      "selection_accuracy": 1.0,
+      "severity": 3,
+      "tied_best_methods": [
+        "fft_R0.025",
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "pixelate",
+      "selected_method": "fft_R0.025",
+      "selection_accuracy": 1.0,
+      "severity": 4,
+      "tied_best_methods": [
+        "fft_R0.025",
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "pixelate",
+      "selected_method": "fft_R0.025",
+      "selection_accuracy": 1.0,
+      "severity": 5,
+      "tied_best_methods": [
+        "fft_R0.025",
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "jpeg_compression",
+      "selected_method": "fft_R0.025",
+      "selection_accuracy": 1.0,
+      "severity": 1,
+      "tied_best_methods": [
+        "fft_R0.025",
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "jpeg_compression",
+      "selected_method": "fft_R0.025",
+      "selection_accuracy": 1.0,
+      "severity": 2,
+      "tied_best_methods": [
+        "fft_R0.025",
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "jpeg_compression",
+      "selected_method": "fft_R0.05",
+      "selection_accuracy": 1.0,
+      "severity": 3,
+      "tied_best_methods": [
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "jpeg_compression",
+      "selected_method": "fft_R0.025",
+      "selection_accuracy": 1.0,
+      "severity": 4,
+      "tied_best_methods": [
+        "fft_R0.025",
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    },
+    {
+      "corruption": "jpeg_compression",
+      "selected_method": "fft_R0.025",
+      "selection_accuracy": 1.0,
+      "severity": 5,
+      "tied_best_methods": [
+        "fft_R0.025",
+        "fft_R0.05",
+        "fft_R0.075",
+        "fft_R0.1",
+        "fft_R0.125",
+        "fft_R0.15",
+        "fft_R0.2",
+        "fft_R0.25",
+        "fft_R0.3",
+        "fft_R0.4",
+        "fft_R0.5",
+        "fft_full"
+      ]
+    }
+  ],
+  "rule": "Maximize mean top-1 fractional accuracy over 75 equally weighted conditions for global choice. Per-condition choices maximize that condition. Exact accuracy ties choose smallest radius; full last.",
+  "status": "selection_choices_only",
+  "tied_global_methods": [
+    "fft_R0.1"
+  ]
+}

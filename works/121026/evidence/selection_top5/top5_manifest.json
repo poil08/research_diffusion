@@ -1,0 +1,68 @@
+{
+  "checks": {
+    "condition_and_overall_top1_parity": true,
+    "mse_psnr_rank_parity": true,
+    "per_query_top1_parity": true,
+    "query_id_alignment": true,
+    "score_hashes": true,
+    "top5_at_least_top1": true
+  },
+  "created_utc": "2026-12-09T00:23:41.047438+00:00",
+  "elapsed_seconds": 65.53353767702356,
+  "evaluation_images_opened": false,
+  "experiment": "cifar_selection_saved_score_top5",
+  "input_dir": "/yunity/poil08/cifar10_selection_matching_001",
+  "interpretation": "Selection-only descriptive results. Original top-1-derived cutoffs unchanged; no top-5 optimization. The same 1,000 originals recur across 75 conditions; queries are not independent originals. All 17 variants are exploratory; frozen policies are separately summarized.",
+  "ks": [
+    1,
+    5
+  ],
+  "methods": [
+    "mse",
+    "psnr",
+    "ssim",
+    "lpips_alex",
+    "sscd_cosine",
+    "fft_R0.025",
+    "fft_R0.05",
+    "fft_R0.075",
+    "fft_R0.1",
+    "fft_R0.125",
+    "fft_R0.15",
+    "fft_R0.2",
+    "fft_R0.25",
+    "fft_R0.3",
+    "fft_R0.4",
+    "fft_R0.5",
+    "fft_full"
+  ],
+  "n_candidates": 1000,
+  "n_conditions": 75,
+  "n_queries": 75000,
+  "new_cutoffs_selected": false,
+  "numpy_version": "1.26.4",
+  "output_sha256": {
+    "by_corruption_top1_top5.csv": "46e0068d09ff1e398ba13bd608620348faa6de758ab34ad30f71d35fb6bb58a7",
+    "by_severity_top1_top5.csv": "f3c165f9e0fb56446ab1ababae978714afe26916fb97d150c1704cae123e53bb",
+    "condition_top1_top5.csv": "b9807c039a88fc0707141681fdcb699feffa4fc677d06906c4fa3a9acf90f0a1",
+    "frozen_policy_conditions.csv": "7445044a9ca2711eda3c8b22999a499ecf6e97ffea803388128048b3ea3aaaa4",
+    "frozen_policy_overall.csv": "29a546a2e3ccc2ff85911e8afbcb683fe8079fde4d53d47141cf748768dd94f6",
+    "overall_top1_top5.csv": "9d9c75a0773db8f391db458f21daf584815759ee8d868cd18891919453c7135a",
+    "selection_cutoff_choices.json": "cee3611686b471f6b5395de2bbff2ccd0dea4bdcb59ba20914e563e33bd8764b"
+  },
+  "script_sha256": "30f1b8d74f2e8d697c16e1755a447c58ddb625725100051a6187e92079563661",
+  "source_sha256": {
+    "candidate_ids.json": "e30f3c27ac0badd9c1b926f9d121aa55110e6c09a8fbf0806712ed68bbb7f2a2",
+    "overall_summary.csv": "e00b57f965d765fa04393883ef30b096521e589590906d562d844707a506f2aa",
+    "run_config.json": "2ada297cc2ea85793a435a1c5b7d41e918cf489914c2605a100693d0629fa90d",
+    "selection_cutoff_choices.json": "cee3611686b471f6b5395de2bbff2ccd0dea4bdcb59ba20914e563e33bd8764b",
+    "selection_manifest.json": "b5885535d907820b7991cae4194577dc171db65ca656ec4b8e71e8ad9a761db2",
+    "selection_summary.csv": "e8dfdf9492ae31a6fff37056cb3fc2d3f1d796ebdc1361a58e0e5b9210dbdb74"
+  },
+  "status": "complete",
+  "ties": {
+    "atol": 1e-08,
+    "rtol": 1e-06,
+    "rule": "Group candidates around the smallest remaining cost using abs(cost-anchor)<=atol+rtol*abs(anchor), remove that group and repeat. Fully included groups get credit 1; a boundary group of g candidates with s slots left gets s/g if it contains the true original. Top-1 uses the original Step 6 rule exactly."
+  }
+}
